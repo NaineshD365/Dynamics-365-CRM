@@ -2,8 +2,6 @@
 
 Reference index of named function declarations in `Automak/WebResources/JS`. This file is documentation only, not an executable bundle. Some names occur multiple times with different implementations; keep the original scripts as the source of truth.
 
-Inventory: 54 JavaScript files scanned; 53 contain named declarations. There are 433 declarations and 270 distinct names.
-
 This index covers named `function` declarations, including nested callbacks. It does not include anonymous callbacks, arrow functions, or object methods. Line numbers refer to the source files when this index was generated and may shift when those files change.
 
 ## Agreement.js

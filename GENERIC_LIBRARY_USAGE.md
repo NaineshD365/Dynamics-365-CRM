@@ -1,4 +1,4 @@
-# Reusable Dynamics 365 / Dataverse Generic Library
+# Reusable Dynamics 365 JS / Dataverse Generic Library
 
 Upload `GenericFunctionsJs.js` as a shared Dynamics 365 web resource. All scripts can then use:
 
